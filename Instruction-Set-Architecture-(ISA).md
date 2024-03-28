@@ -1,3 +1,7 @@
+Maximum Instruction Size: 3 Bytes (24 Bits)
+
+Opcode | Destination Register | Source/Operand 1 | Immediate/Operand 2
+
 The following is the current list of operations that will be supported:
 | **Opcode** | **Description**                                                            | **Usage**        |
 |:----------:| -------------------------------------------------------------------------- | ---------------- |
