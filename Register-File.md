@@ -49,14 +49,14 @@
 * Stores various flags
 * Cannot be used as a general register under any circumstance
 
-| Bit | Name |                      Description                    |      Affected By    |
-|:---:|:----:|:---------------------------------------------------:|:-------------------:|
-|  0  |  `c` |        Carry flag, final carry output result        | `cp`, ALU functions |
-|  1  |  `z` | Zero flag, indicates result of an operation is zero |         `cp`        |
-|  2  |  `s` |             Sign flag, MSB of the result            | `cp`, ALU functions |
-|  3  |  `p` |            Parity flag, LSB of the result           | `cp`, ALU functions |
-|  4  |  `i` |                   Interrupt enable                  |      `ei`, `di`     |
-|  5  |      |                                                     |                     |
-|  6  |      |                                                     |                     |
-|  7  |      |                                                     |                     |
+| Bit | Name |                     Description                     |      Affected By      |
+|:---:|:----:|:---------------------------------------------------:|:---------------------:|
+|  0  |  `c` |        Carry flag, final carry output result        |   `cp`, ALU functions |
+|  1  |  `z` | Zero flag, indicates result of an operation is zero |          `cp`         |
+|  2  |  `s` |             Sign flag, MSB of the result            |  `cp`, ALU functions` |
+|  3  |  `p` |            Parity flag, LSB of the result           |   `cp`, ALU functions |
+|  4  |  `i` |                   Interrupt enable                  |       `ei`, `di`      |
+|  5  |  `w` |         CPU in wait mode (paused execution)         |         `wait`        |
+|  6  |      |                                                     |                       |
+|  7  |      |                                                     |                       |
 
