@@ -22,9 +22,9 @@
 
 # General Purpose Registers
 * 8-bit word size
-* Any of them can be used together with another register in any order for address operations
+* Any of them can be used together with adjacent registers for address operations
 * Can be used for calculations without additional side effects
-* 5 (r4 through r8) available under all circumstances
+* 5 registers (r4 through r8) available under all circumstances
 
 # Special Registers
 ## Device Select
