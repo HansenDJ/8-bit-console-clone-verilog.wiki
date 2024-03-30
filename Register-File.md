@@ -27,6 +27,15 @@
 * 5 (r4 through r8) available under all circumstances
 
 # Special Registers
+## Device Select
+* Used for memory operations, can be used as a general register when not accessing memory
+  * TODO: only by convention or a hard requirement?
+* When memory operations occur, this can select the device/memory bank
+* Effectively allows for 256 different I/O devices with 16-bit address spaces
+
+## Memory Access
+* Conventionally stores any 16-bit address in `ra` and `rb`
+
 ## Interrupt Address
 * Can be used as a general register if interrupts aren't enabled
 * `rih` and `ril` make up a 16-bit address pointing to the desired interrupt routine
