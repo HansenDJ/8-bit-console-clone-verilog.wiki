@@ -166,6 +166,6 @@ Signed less than, store 0 in `s`
 A whopping 4 bytes large! Usable for address operations or 16-bit add and multiply operations.
 
 
-| Opcode | Machine Code |  Destination  | Index Shift Multiply |     Index     |     Offset     | Operation Summary     |
-| :------: | :------------: | :-------------: | :--------------------: | :-------------: | :---------------: | ----------------------- |
-|  lea  |    `0x23`    | Register Pair |       0 to 15       | Register Pair | 8-bit Immediate | d <= d + (i << m) + o |
+| Opcode | Machine Code |  Destination  |   Index Shift Multiply   |     Index     |     Offset     | Operation Summary     |
+| :------: | :------------: | :-------------: | :-------------------------: | :-------------: | :---------------: | ----------------------- |
+|  lea  |    `0x23`    | Register Pair | 0 to 15 (4-bit Immediate) | Register Pair | 8-bit Immediate | d <= d + (i << m) + o |
