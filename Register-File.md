@@ -7,8 +7,8 @@
 |  r1  |   Routine Argument 2   |                     Caller Saved                     |
 |  r2  |   Routine Argument 3   |                     Caller Saved                     |
 |  r3  |   Routine Argument 4   |                     Caller Saved                     |
-|  r4  |     General Purpose     |                     Callee Saved                     |
-|  r5  |     General Purpose     |                     Callee Saved                     |
+|  r4  |    Upper Accumulator    |                     Callee Saved                     |
+|  r5  |       Accumulator       |                     Callee Saved                     |
 |  r6  |     General Purpose     |                     Callee Saved                     |
 |  r7  |     General Purpose     |                     Callee Saved                     |
 |  r8  |     General Purpose     |                     Callee Saved                     |
