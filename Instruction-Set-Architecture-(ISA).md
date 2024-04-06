@@ -133,7 +133,7 @@ These operations store the result in the same register the operation is performe
 
 | Opcode | Machine Code | Source/Destination | Operation Summary |
 | :------: | :------------: | :------------------: | ------------------- |
-|  com  |    `0x1c`    |      Register      | r <= ~r           |
+|  not  |    `0x1c`    |      Register      | r <= ~r           |
 |  inc  |    `0x1d`    |      Register      | r <= r + 1        |
 |  dec  |    `0x1e`    |      Register      | r <= r - 1        |
 |  incw  |    `0x1f`    |   Register Pair   | r <= r + 1        |
@@ -148,8 +148,8 @@ Two bytes long, preserves the operand.
 
 | Opcode | Machine Code |    Operand    | Operation Summary     |
 | :------: | :------------: | :-------------: | ----------------------- |
-|   cp   |    `0x21`    |   Register   | Set flags (see below) |
-|  cpw  |    `0x22`    | Register Pair | Set flags (see below) |
+|   cmp   |    `0x21`    |   Register   | Set flags (see below) |
+|  cmpw  |    `0x22`    | Register Pair | Set flags (see below) |
 
 Check equal values, store in 1 if equal `z`
 
