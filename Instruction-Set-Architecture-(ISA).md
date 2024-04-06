@@ -161,7 +161,7 @@ Signed greater than, store 1 in `s`
 
 Signed less than, store 0 in `s`
 
-#### Load Equivalent Address
+#### Load Effective Address
 
 A whopping 4 bytes large! Usable for address operations or 16-bit add and multiply operations.
 
