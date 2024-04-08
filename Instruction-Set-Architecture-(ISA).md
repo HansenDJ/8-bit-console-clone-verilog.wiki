@@ -76,7 +76,7 @@ These types of operations include fetching and storing data in memory and regist
 |  str  |    `0x02`    | Destination Address (Register Pair) |        Source Register        | Store data to memory at a given address.         |
 |  movw  |    `0x03`    |      Destination Register Pair      |      Source Register Pair      | Moves values between registers in wide bit mode. |
 |  ldi  |    `0x04`    |        Destination Register        |        8-bit immediate        | Load immediate into register                     |
-|  sti  |    `0x05`    | Destination Address (Register Pair) |        8-bit immediate        | Load immediate into memory location              |
+|  ~~sti~~  |    `0x05`    | ~~Destination Address (Register Pair)~~ |        ~~8-bit immediate~~        | ~~Load immediate into memory location~~ This was a stupid idea.              |
 
 ### Stack Operations
 
