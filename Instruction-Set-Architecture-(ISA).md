@@ -128,7 +128,7 @@ All of these operations require 3 bytes.
 
 ### Operation On Destination
 
-These operations store the result in the same register the operation is performed on. These require 3 bytes.
+These operations store the result in the same register the operation is performed on. These require 2 bytes.
 
 
 | Opcode | Machine Code | Source/Destination | Operation Summary |
